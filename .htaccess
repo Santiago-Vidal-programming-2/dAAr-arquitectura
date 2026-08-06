@@ -1,0 +1,8 @@
+# Bloquea el acceso directo por navegador a los archivos de configuración,
+# aunque alguien adivine la URL exacta.
+<FilesMatch "^config(\.example)?\.php$">
+    Require all denied
+</FilesMatch>
+
+# No permitas listar el contenido de la carpeta si el índice falta.
+Options -Indexes
